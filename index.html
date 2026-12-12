@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="المهرجان العربي الأول للإبداع الذكي - الإبداع الذكي حق لكل طفل">
+  <title>المهرجان العربي الأول للإبداع الذكي</title>
+  <style>
+    :root{
+      --ink:#18343b; --muted:#60747a; --teal:#087f75; --teal2:#13a18f;
+      --gold:#c49a45; --paper:#f7faf8; --line:#dce8e3; --white:#fff;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.9}
+    .hero{position:relative;overflow:hidden;background:linear-gradient(130deg,#103f48 0%,#087f75 58%,#17a28d 100%);color:white;padding:64px 22px 58px;text-align:center}
+    .hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.14);border-radius:50%;width:360px;height:360px}
+    .hero:before{top:-230px;right:-90px}.hero:after{bottom:-285px;left:-70px;width:440px;height:440px}
+    .hero-inner{position:relative;z-index:1;max-width:1000px;margin:auto}
+    .eyebrow{font-size:.98rem;letter-spacing:.04em;color:#e8d5a7;margin:0 0 12px}
+    h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.45;margin:0;font-weight:800}
+    .slogan{font-size:clamp(1.25rem,3vw,2rem);color:#ffe4a8;font-weight:700;margin:10px 0 25px}
+    .intro{max-width:780px;margin:0 auto;color:#edf8f5;font-size:1.08rem}
+    .organizers{max-width:1050px;margin:-25px auto 0;position:relative;z-index:2;padding:0 18px}
+    .org-panel{background:white;border:1px solid var(--line);border-radius:18px;padding:23px 26px;box-shadow:0 12px 35px rgba(18,65,61,.09);text-align:center}
+    .org-label{color:var(--gold);font-weight:bold;margin:0 0 12px}
+    .orgs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .org{padding:12px 10px;border-left:1px solid var(--line);font-weight:700}
+    .org:last-child{border-left:0}
+    main{max-width:1120px;margin:55px auto;padding:0 20px}
+    .section-head{text-align:center;margin-bottom:28px}
+    .section-head h2{font-size:1.9rem;margin:0 0 5px;color:var(--teal)}
+    .section-head p{margin:0;color:var(--muted)}
+    .axes{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+    .axis{background:#fff;border:1px solid var(--line);border-radius:18px;padding:25px;display:flex;gap:18px;align-items:flex-start;box-shadow:0 5px 18px rgba(21,65,58,.04)}
+    .axis-icon{flex:0 0 64px;height:64px;border-radius:17px;display:grid;place-items:center;font-size:2rem;background:#e8f4f0}
+    .axis:nth-child(2) .axis-icon{background:#fbf2e4}
+    .axis:nth-child(3) .axis-icon{background:#edf0fa}
+    .axis:nth-child(4) .axis-icon{background:#f6eaf0}
+    .axis h3{margin:0 0 5px;font-size:1.35rem;color:var(--teal)}
+    .axis p{margin:0;color:var(--muted)}
+    .note{margin:22px 0 0;padding:15px 18px;background:#edf6f2;border-right:4px solid var(--teal2);border-radius:10px;color:#365a57}
+    .vision{margin-top:58px;background:#123f47;color:#fff;border-radius:22px;padding:34px;text-align:center}
+    .vision h2{margin:0 0 10px;color:#f2d79f;font-size:1.8rem}
+    .vision p{max-width:850px;margin:0 auto;color:#edf7f4;font-size:1.08rem}
+    .goals{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:24px}
+    .goal{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.15);padding:13px 16px;border-radius:12px;text-align:right}
+    footer{text-align:center;padding:25px 18px;color:var(--muted);font-size:.92rem}
+    @media(max-width:700px){
+      .hero{padding:48px 18px 45px}.orgs,.axes,.goals{grid-template-columns:1fr}
+      .org{border-left:0;border-bottom:1px solid var(--line)}.org:last-child{border-bottom:0}
+      .axis{padding:20px;gap:13px}.axis-icon{flex-basis:54px;height:54px;font-size:1.7rem}
+      main{margin:42px auto}.vision{padding:26px 20px}
+    }
+    @media print{
+      body{background:#fff}.hero{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+      .org-panel,.axis,.vision{box-shadow:none;break-inside:avoid}
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">تظاهرة عربية للإبداع والابتكار الدامج</p>
+      <h1>المهرجان العربي الأول<br>للإبداع الذكي</h1>
+      <p class="slogan">الإبداع الذكي حق لكل طفل</p>
+      <p class="intro">
+        فضاء عربي يحتفي بمواهب الأطفال ذوي الإعاقة، ويمنحهم فرصاً للتعبير والابتكار
+        من خلال توظيف الذكاء الاصطناعي والتكنولوجيات الرقمية، في بيئة دامجة تثمّن
+        الاختلاف وتؤمن بأن لكل طفل طريقته الخاصة في الإبداع.
+      </p>
+    </div>
+  </header>
+
+  <section class="organizers" aria-label="الجهات المنظمة">
+    <div class="org-panel">
+      <p class="org-label">تنظيم</p>
+      <div class="orgs">
+        <div class="org">المنظمة العربية للتربية والثقافة والعلوم<br>(الألكسو)</div>
+        <div class="org">كرسي الألكسو للتربية والعلوم والثقافة الدامجة</div>
+        <div class="org">الجمعية التونسية للمبادرات التربوية</div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section aria-labelledby="axes-title">
+      <div class="section-head">
+        <h2 id="axes-title">محاور المهرجان الأربعة</h2>
+        <p>أربع نوافذ للتعبير والإبداع، ومساحة واحدة تجمع الجميع</p>
+      </div>
+
+      <div class="axes">
+        <article class="axis">
+          <div class="axis-icon" aria-hidden="true">🎙️</div>
+          <div>
+            <h3>صوتي الذكي</h3>
+            <p>الإبداع بالصوت والإنتاج السمعي: القصص الصوتية، والبودكاست، والإلقاء، والحكايات والمؤثرات الصوتية.</p>
+          </div>
+        </article>
+
+        <article class="axis">
+          <div class="axis-icon" aria-hidden="true">🎨</div>
+          <div>
+            <h3>ريشتي الذكية</h3>
+            <p>الإبداع البصري والفني: الرسم الرقمي، والتصميم، واللوحات الفنية، والقصص المصوّرة.</p>
+          </div>
+        </article>
+
+        <article class="axis">
+          <div class="axis-icon" aria-hidden="true">✍️</div>
+          <div>
+            <h3>قلمي الذكي</h3>
+            <p>الإبداع بالكلمة: تأليف القصص، والنصوص، والخواطر، والشعر، والكتب الرقمية بمساندة الأدوات الذكية.</p>
+          </div>
+        </article>
+
+        <article class="axis">
+          <div class="axis-icon" aria-hidden="true">📸</div>
+          <div>
+            <h3>عدستي الذكية</h3>
+            <p>الإبداع بالصورة والحركة: التصوير الفوتوغرافي، وصناعة الفيديو، والأفلام القصيرة، والقصص المرئية.</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="note">
+        <strong>مبدأ المشاركة الدامجة:</strong>
+        المحاور مسارات إبداعية مفتوحة وليست قيوداً مرتبطة بنوع الإعاقة؛
+        ويحق لكل طفل اختيار المحور الذي يعبّر عن اهتماماته، مع توفير وسائل النفاذ
+        والتواصل والدعم المناسبة لاحتياجاته.
+      </p>
+    </section>
+
+    <section class="vision" aria-labelledby="vision-title">
+      <h2 id="vision-title">رؤيتنا</h2>
+      <p>
+        أن يكون المهرجان موعداً عربياً للاحتفاء بإبداعات الأطفال ذوي الإعاقة،
+        وتمكينهم من اكتشاف قدراتهم وتطويرها، والمشاركة الفاعلة في عالم رقمي
+        يضمن تكافؤ الفرص ويجعل التكنولوجيا جسراً نحو الاستقلالية والتعبير والابتكار.
+      </p>
+      <div class="goals">
+        <div class="goal">ترسيخ الحق في الإبداع الرقمي والذكاء الاصطناعي لكل طفل.</div>
+        <div class="goal">إبراز المواهب والقدرات المتنوعة للأطفال ذوي الإعاقة.</div>
+        <div class="goal">تشجيع إنتاج أعمال إبداعية أصيلة باستخدام الأدوات الرقمية.</div>
+        <div class="goal">تعزيز التعاون وتبادل الخبرات بين المؤسسات والمبادرات العربية.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    المهرجان العربي الأول للإبداع الذكي · الإبداع الذكي حق لكل طفل
+  </footer>
+</body>
+</html>
